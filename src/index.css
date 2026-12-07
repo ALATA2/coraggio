@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-slate-200/90 bg-white shadow-sm dark:border-slate-800/90 dark:bg-surface-900/90;
+  }
+
+  .card-muted {
+    @apply rounded-xl border border-slate-200/80 bg-slate-50/80 dark:border-slate-800/80 dark:bg-surface-850/80;
+  }
+
+  .badge-buy {
+    @apply bg-emerald-500/15 text-emerald-700 border border-emerald-500/30 dark:text-emerald-300;
+  }
+
+  .badge-accumulate {
+    @apply bg-teal-500/15 text-teal-700 border border-teal-500/30 dark:text-teal-300;
+  }
+
+  .badge-hold {
+    @apply bg-amber-500/15 text-amber-700 border border-amber-500/30 dark:text-amber-300;
+  }
+
+  .badge-reduce {
+    @apply bg-orange-500/15 text-orange-700 border border-orange-500/30 dark:text-orange-300;
+  }
+
+  .badge-avoid {
+    @apply bg-rose-500/15 text-rose-700 border border-rose-500/30 dark:text-rose-300;
+  }
+}
+
+/* Scrollbar sottile */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}
